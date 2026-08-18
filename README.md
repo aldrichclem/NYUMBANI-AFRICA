@@ -1,2 +1,1 @@
-# NYUMBANI-AFRICA
-WEB APP THAT TELLS PEOPLE THE UNDOCUMENTATED AFRICA
+nyumbani africa - preserving celebrating and sharing africa's cultures , traditions , heritage and stories
